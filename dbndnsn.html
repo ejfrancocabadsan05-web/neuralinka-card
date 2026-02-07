@@ -1,0 +1,203 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070A12" />
+  <title>NEURALINKA SYSTEMS • EJ FRANCO B. CABADSAN</title>
+  <meta name="description" content="EJ Franco B. Cabadsan — Founder & CEO of NEURALINKA SYSTEMS. Add contact, connect, and explore services." />  <!-- Open Graph / Social Preview -->  <meta property="og:title" content="NEURALINKA SYSTEMS • EJ Franco B. Cabadsan" />
+  <meta property="og:description" content="Add my contact, connect on LinkedIn/GitHub, and explore NEURALINKA services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./og-image.png" />  <style>
+    :root{
+      --bg0:#050611;
+      --bg1:#070A12;
+      --card:#0B1020;
+      --card2:#0A0F1D;
+      --text:#EAF0FF;
+      --muted:#A9B4D6;
+      --muted2:#7F8BB0;
+      --line:rgba(255,255,255,.08);
+      --accent:#2E6BFF; /* Tech Blue */
+      --accent2:#00E5FF;
+      --shadow:0 18px 60px rgba(0,0,0,.55);
+      --radius:20px;
+      --radius2:16px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 20% 0%, rgba(46,107,255,.25), transparent 55%),
+        radial-gradient(900px 600px at 90% 10%, rgba(0,229,255,.18), transparent 60%),
+        radial-gradient(800px 600px at 50% 100%, rgba(46,107,255,.14), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px 16px;
+    }
+
+    .wrap{width:min(980px,100%)}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:18px;
+    }
+
+    @media (max-width: 860px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      overflow:hidden;
+      position:relative;
+    }
+
+    .card:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background: radial-gradient(700px 260px at 20% 0%, rgba(46,107,255,.18), transparent 70%);
+      pointer-events:none;
+      filter: blur(2px);
+    }
+
+    .inner{position:relative; padding:22px}
+
+    .top{
+      display:flex;
+      gap:14px;
+      align-items:center;
+    }
+
+    .logo{
+      width:56px; height:56px;
+      border-radius:16px;
+      background:
+        radial-gradient(18px 18px at 30% 30%, rgba(0,229,255,.9), transparent 60%),
+        radial-gradient(26px 26px at 70% 70%, rgba(46,107,255,.9), transparent 60%),
+        linear-gradient(135deg, rgba(46,107,255,.35), rgba(0,229,255,.18));
+      border:1px solid rgba(255,255,255,.14);
+      display:grid;
+      place-items:center;
+      box-shadow: 0 10px 30px rgba(46,107,255,.18);
+    }
+
+    .logo svg{opacity:.95}
+
+    .brand{
+      display:flex;
+      flex-direction:column;
+      gap:2px;
+      min-width:0;
+    }
+
+    .brand .company{
+      font-weight:700;
+      letter-spacing:.16em;
+      font-size:12px;
+      color: rgba(234,240,255,.9);
+      text-transform:uppercase;
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .brand .tagline{color:var(--muted2); font-size:13px;}
+
+    .hero{padding-top:18px; display:flex; flex-direction:column; gap:10px}
+
+    .name{
+      font-size:28px;
+      line-height:1.15;
+      font-weight:800;
+      letter-spacing:.02em;
+      margin:0;
+    }
+
+    .role{color:var(--muted); font-size:14px}
+
+    .badges{display:flex; gap:10px; flex-wrap:wrap; padding-top:4px}
+
+    .badge{
+      font-size:12px;
+      color: rgba(234,240,255,.9);
+      padding:8px 10px;
+      border-radius: 999px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(10,15,29,.55);
+      backdrop-filter: blur(10px);
+    }
+
+    .badge strong{color:var(--accent2)}
+
+    .divider{height:1px; background:var(--line); margin:18px 0}
+
+    .btnrow{display:flex; gap:12px; flex-wrap:wrap}
+
+    .btn{
+      appearance:none;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(11,16,32,.6);
+      color: var(--text);
+      padding:12px 14px;
+      border-radius: 14px;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-weight:650;
+      transition: transform .12s ease, border-color .12s ease, background .12s ease;
+    }
+
+    .btn:hover{transform: translateY(-1px); border-color: rgba(46,107,255,.55); background: rgba(46,107,255,.10)}
+
+    .btn.primary{
+      border-color: rgba(46,107,255,.65);
+      background: linear-gradient(135deg, rgba(46,107,255,.34), rgba(0,229,255,.10));
+    }
+
+    .btn.primary:hover{border-color: rgba(0,229,255,.65)}
+
+    .btn svg{opacity:.95}
+
+    .list{display:flex; flex-direction:column; gap:10px}
+
+    .item{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding:12px 14px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(10,15,29,.55);
+      backdrop-filter: blur(10px);
+    }
+
+    .item .left{display:flex; align-items:center; gap:10px; min-width:0}
+    .item .label{color:var(--muted2); font-size:12px; text-transform:uppercase; letter-spacing:.12em}
+    .item .value{font-size:14px; font-weight:650; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+
+    .item a{color:var(--text); text-decoration:none}
+    .item a:hover{color: rgba(0,229,255,.95)}
+
+    .copy{
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(11,16,32,.55);
+      color: var(--text);
+      padding:9px 12px;
+      border-radius: 12px;
+      cursor:pointer;
+     
